@@ -1,4 +1,4 @@
-# Netmex — Laravel Attributes: Route
+# Netmex - Laravel Attributes: Route
 
 [![Packagist Version](https://img.shields.io/packagist/v/netmex/laravel-attributes.svg)](https://packagist.org/packages/netmex/laravel-attributes)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
