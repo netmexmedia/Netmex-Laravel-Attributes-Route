@@ -1,0 +1,61 @@
+# Ignore vendor dependencies (don't commit /vendor for libraries)
+/vendor/
+
+# Composer PHAR
+/composer.phar
+
+# Composer lock: for libraries you usually DON'T commit composer.lock
+# Uncomment the next line if this is an application and you want to ignore composer.lock
+# /composer.lock
+
+# Environment files
+.env
+.env.*.local
+.env.local
+.env.testing
+
+# PHPStorm / JetBrains
+/.idea/
+.phpstorm.meta.php
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs and cache
+/storage/
+logs/
+*.log
+coverage/
+tests/_output/
+.phpunit.result.cache
+
+# Framework / build
+bootstrap/cache/
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.swp
+*~
+*.cache
+
+# Ignore generated phar / build artifacts
+*.phar
+
+# Local IDE/run artifacts
+.idea/
+*.iml
+
+# End of .gitignore
+
